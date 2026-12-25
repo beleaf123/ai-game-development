@@ -1,0 +1,9 @@
+# Only the files listed here can be committed.
+# Everything else is the readable version of the guide and stays on this computer.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/favicon.svg
+!/index.html
+!/preview.png
